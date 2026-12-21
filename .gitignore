@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+secrets.py
+config_private.py
+smartdesk_data.csv

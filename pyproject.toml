@@ -1,0 +1,7 @@
+[project]
+name = "smartdesk"
+version = "0.1.0"
+requires-python = ">=3.15"
+dependencies = [
+    "matplotlib>=3.11.2",
+]

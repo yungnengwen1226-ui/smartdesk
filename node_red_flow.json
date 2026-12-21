@@ -1,0 +1,1560 @@
+[
+    {
+        "id": "123ecc29385c96d6",
+        "type": "tab",
+        "label": "流程1",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "flow_demo_local",
+        "type": "tab",
+        "label": "教室監測(模擬版)",
+        "disabled": false,
+        "info": ""
+    },
+    {
+        "id": "8ad4d7b8c578091b",
+        "type": "tab",
+        "label": "SmartDesk 智慧書桌",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "3771dd058720e237",
+        "type": "ui_tab",
+        "name": "ESP32-DHT22",
+        "icon": "dashboard",
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "291a432c57d23774",
+        "type": "ui_base",
+        "theme": {
+            "name": "theme-light",
+            "lightTheme": {
+                "default": "#0094CE",
+                "baseColor": "#0094CE",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif",
+                "edited": true,
+                "reset": false
+            },
+            "darkTheme": {
+                "default": "#097479",
+                "baseColor": "#097479",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif",
+                "edited": false
+            },
+            "customTheme": {
+                "name": "Untitled Theme 1",
+                "default": "#4B7930",
+                "baseColor": "#4B7930",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif"
+            },
+            "themeState": {
+                "base-color": {
+                    "default": "#0094CE",
+                    "value": "#0094CE",
+                    "edited": false
+                },
+                "page-titlebar-backgroundColor": {
+                    "value": "#0094CE",
+                    "edited": false
+                },
+                "page-backgroundColor": {
+                    "value": "#fafafa",
+                    "edited": false
+                },
+                "page-sidebar-backgroundColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "group-textColor": {
+                    "value": "#1bbfff",
+                    "edited": false
+                },
+                "group-borderColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "group-backgroundColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "widget-textColor": {
+                    "value": "#111111",
+                    "edited": false
+                },
+                "widget-backgroundColor": {
+                    "value": "#0094ce",
+                    "edited": false
+                },
+                "widget-borderColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "base-font": {
+                    "value": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif"
+                }
+            },
+            "angularTheme": {
+                "primary": "indigo",
+                "accents": "blue",
+                "warn": "red",
+                "background": "grey",
+                "palette": "light"
+            }
+        },
+        "site": {
+            "name": "Node-RED Dashboard",
+            "hideToolbar": "false",
+            "allowSwipe": "false",
+            "lockMenu": "false",
+            "allowTempTheme": "true",
+            "dateFormat": "DD/MM/YYYY",
+            "sizes": {
+                "sx": 48,
+                "sy": 48,
+                "gx": 6,
+                "gy": 6,
+                "cx": 6,
+                "cy": 6,
+                "px": 0,
+                "py": 0
+            }
+        }
+    },
+    {
+        "id": "0ed42d847c951442",
+        "type": "ui_group",
+        "name": "mqtt_test",
+        "tab": "3771dd058720e237",
+        "order": 1,
+        "disp": true,
+        "width": 6,
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "node_ui_tab",
+        "type": "ui_tab",
+        "name": "Home",
+        "icon": "dashboard",
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "node_ui_group",
+        "type": "ui_group",
+        "name": "教室監測",
+        "tab": "node_ui_tab",
+        "order": 1,
+        "disp": true,
+        "width": "14",
+        "collapse": false
+    },
+    {
+        "id": "62bafeb4dbbfefef",
+        "type": "mqtt-broker",
+        "name": "D1546777",
+        "broker": "mqtt.clearsky.idv.tw",
+        "port": 1883,
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": 4,
+        "keepalive": 60,
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "D1546777/esp32/data/dht22",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "872539a432578107",
+        "type": "mqtt-broker",
+        "name": "SmartDesk EMQX",
+        "broker": "broker.emqx.io",
+        "port": 1883,
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": 4,
+        "keepalive": 60,
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "be18d39f21da40bd",
+        "type": "ui-base",
+        "name": "My Dashboard",
+        "path": "/dashboard",
+        "appIcon": "",
+        "includeClientData": true,
+        "acceptsClientConfig": [
+            "ui-notification",
+            "ui-control"
+        ],
+        "showPathInSidebar": false,
+        "headerContent": "page",
+        "navigationStyle": "default",
+        "titleBarStyle": "default",
+        "showReconnectNotification": true,
+        "notificationDisplayTime": 1,
+        "showDisconnectNotification": true,
+        "allowInstall": false,
+        "allowDebugView": true
+    },
+    {
+        "id": "b7afff1737c964c3",
+        "type": "ui-theme",
+        "name": "Default Theme",
+        "colors": {
+            "surface": "#fcfcfd",
+            "primary": "#0d74ce",
+            "bgPage": "#f9f9fb",
+            "groupBg": "#ffffff",
+            "groupOutline": "#d9d9e0"
+        },
+        "sizes": {
+            "density": "default",
+            "pagePadding": "12px",
+            "groupGap": "12px",
+            "groupBorderRadius": "4px",
+            "widgetGap": "12px"
+        }
+    },
+    {
+        "id": "14cbb572ce0e5d1c",
+        "type": "ui-page",
+        "name": "SmartDesk 智慧書桌",
+        "ui": "be18d39f21da40bd",
+        "path": "/page1",
+        "icon": "home",
+        "layout": "grid",
+        "theme": "b7afff1737c964c3",
+        "breakpoints": [
+            {
+                "name": "Default",
+                "px": "0",
+                "cols": "3"
+            },
+            {
+                "name": "Tablet",
+                "px": "576",
+                "cols": "6"
+            },
+            {
+                "name": "Small Desktop",
+                "px": "768",
+                "cols": "9"
+            },
+            {
+                "name": "Desktop",
+                "px": "1024",
+                "cols": "12"
+            }
+        ],
+        "tabs": [],
+        "untabbedGroups": "tabs",
+        "order": 1,
+        "className": "",
+        "visible": "true",
+        "disabled": "false"
+    },
+    {
+        "id": "1c82f1d90e10aa42",
+        "type": "ui-group",
+        "name": "即時環境監測",
+        "page": "14cbb572ce0e5d1c",
+        "width": "12",
+        "height": 1,
+        "order": 3,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default",
+        "keepLoaded": false,
+        "tab": ""
+    },
+    {
+        "id": "dc37c4bf6647563c",
+        "type": "ui_spacer",
+        "z": "123ecc29385c96d6",
+        "name": "spacer",
+        "group": "node_ui_group",
+        "order": 1,
+        "width": 1,
+        "height": 1
+    },
+    {
+        "id": "d8c5e37fda4da63f",
+        "type": "ui-group",
+        "name": "\t歷史環境紀錄",
+        "page": "14cbb572ce0e5d1c",
+        "width": "12",
+        "height": 1,
+        "order": 2,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default",
+        "keepLoaded": false,
+        "tab": ""
+    },
+    {
+        "id": "7e9a6a03ea7684e5",
+        "type": "ui-group",
+        "name": "\t遠端警示設定",
+        "page": "14cbb572ce0e5d1c",
+        "width": "12",
+        "height": 1,
+        "order": 1,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default",
+        "keepLoaded": false,
+        "tab": ""
+    },
+    {
+        "id": "230edb80d1ef6a14",
+        "type": "mqtt in",
+        "z": "123ecc29385c96d6",
+        "name": "",
+        "topic": "D1546777/esp32/data/dht22",
+        "qos": "2",
+        "datatype": "auto-detect",
+        "broker": "62bafeb4dbbfefef",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 220,
+        "y": 300,
+        "wires": [
+            [
+                "6675c9be785ce134",
+                "492e57ccd6289df7"
+            ]
+        ]
+    },
+    {
+        "id": "6675c9be785ce134",
+        "type": "debug",
+        "z": "123ecc29385c96d6",
+        "name": "debug 1",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 480,
+        "y": 300,
+        "wires": []
+    },
+    {
+        "id": "492e57ccd6289df7",
+        "type": "json",
+        "z": "123ecc29385c96d6",
+        "name": "",
+        "property": "payload",
+        "action": "",
+        "pretty": false,
+        "x": 430,
+        "y": 440,
+        "wires": [
+            [
+                "dc05d01c87f82160",
+                "eff115a4cc45448f"
+            ]
+        ]
+    },
+    {
+        "id": "dc05d01c87f82160",
+        "type": "function",
+        "z": "123ecc29385c96d6",
+        "name": "function 1",
+        "func": "var p = JSON.parse(msg.payload);\nmsg.payload = p.temperature;\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 660,
+        "y": 400,
+        "wires": [
+            [
+                "44f443aa3865556c",
+                "c0af9367a1384b5e"
+            ]
+        ]
+    },
+    {
+        "id": "eff115a4cc45448f",
+        "type": "function",
+        "z": "123ecc29385c96d6",
+        "name": "function 2",
+        "func": "var p = JSON.parse(msg.payload);\nmsg.payload = p.humidity;\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 660,
+        "y": 460,
+        "wires": [
+            [
+                "ee183261e795b012",
+                "1baaf776b0ca8816"
+            ]
+        ]
+    },
+    {
+        "id": "44f443aa3865556c",
+        "type": "ui_gauge",
+        "z": "123ecc29385c96d6",
+        "name": "",
+        "group": "0ed42d847c951442",
+        "order": 0,
+        "width": 0,
+        "height": 0,
+        "gtype": "gage",
+        "title": "temperature",
+        "label": "度c",
+        "format": "{{value|number:2}}度c",
+        "min": 0,
+        "max": 10,
+        "colors": [
+            "#00b500",
+            "#e6e600",
+            "#ca3838"
+        ],
+        "seg1": "15",
+        "seg2": "25",
+        "diff": false,
+        "className": "",
+        "x": 910,
+        "y": 340,
+        "wires": []
+    },
+    {
+        "id": "c0af9367a1384b5e",
+        "type": "ui_chart",
+        "z": "123ecc29385c96d6",
+        "name": "",
+        "group": "0ed42d847c951442",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "label": "temperature_chart",
+        "chartType": "line",
+        "legend": "false",
+        "xformat": "HH:mm:ss",
+        "interpolate": "linear",
+        "nodata": "",
+        "dot": false,
+        "ymin": "0",
+        "ymax": "40",
+        "removeOlder": "3",
+        "removeOlderPoints": "",
+        "removeOlderUnit": "60",
+        "cutout": 0,
+        "useOneColor": false,
+        "useUTC": false,
+        "colors": [
+            "#1f77b4",
+            "#aec7e8",
+            "#ff7f0e",
+            "#2ca02c",
+            "#98df8a",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "outputs": 1,
+        "useDifferentColor": false,
+        "className": "",
+        "x": 970,
+        "y": 420,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "ee183261e795b012",
+        "type": "ui_gauge",
+        "z": "123ecc29385c96d6",
+        "name": "",
+        "group": "0ed42d847c951442",
+        "order": 2,
+        "width": 0,
+        "height": 0,
+        "gtype": "gage",
+        "title": "himidity",
+        "label": "%",
+        "format": "{{value}}",
+        "min": "30",
+        "max": "100",
+        "colors": [
+            "#00b500",
+            "#e6e600",
+            "#ca3838"
+        ],
+        "seg1": "50",
+        "seg2": "70",
+        "diff": false,
+        "className": "",
+        "x": 980,
+        "y": 500,
+        "wires": []
+    },
+    {
+        "id": "1baaf776b0ca8816",
+        "type": "ui_chart",
+        "z": "123ecc29385c96d6",
+        "name": "",
+        "group": "0ed42d847c951442",
+        "order": 3,
+        "width": 0,
+        "height": 0,
+        "label": "humidity-chart",
+        "chartType": "line",
+        "legend": "true",
+        "xformat": "HH:mm:ss",
+        "interpolate": "linear",
+        "nodata": "",
+        "dot": false,
+        "ymin": "30",
+        "ymax": "100",
+        "removeOlder": "3",
+        "removeOlderPoints": "",
+        "removeOlderUnit": "60",
+        "cutout": 0,
+        "useOneColor": false,
+        "useUTC": false,
+        "colors": [
+            "#1f77b4",
+            "#aec7e8",
+            "#ff7f0e",
+            "#2ca02c",
+            "#98df8a",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "outputs": 1,
+        "useDifferentColor": false,
+        "className": "",
+        "x": 980,
+        "y": 560,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "node_inject_sim",
+        "type": "inject",
+        "z": "flow_demo_local",
+        "name": "每2秒產生模擬資料",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "2",
+        "crontab": "",
+        "once": true,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 140,
+        "y": 220,
+        "wires": [
+            [
+                "node_fn_gen"
+            ]
+        ]
+    },
+    {
+        "id": "node_fn_gen",
+        "type": "function",
+        "z": "flow_demo_local",
+        "name": "模擬感測器數值",
+        "func": "msg.payload = {\n    temp: Number((24 + Math.random() * 8).toFixed(1)),\n    humi: Math.round(50 + Math.random() * 25),\n    dist: Number((40 + Math.random() * 100).toFixed(1))\n};\nreturn msg;",
+        "outputs": 1,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 340,
+        "y": 220,
+        "wires": [
+            [
+                "node_fn_temp",
+                "node_fn_humi",
+                "node_fn_dist"
+            ]
+        ]
+    },
+    {
+        "id": "node_fn_temp",
+        "type": "function",
+        "z": "flow_demo_local",
+        "name": "取溫度",
+        "func": "msg.payload = msg.payload.temp;\nreturn msg;",
+        "outputs": 1,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 540,
+        "y": 140,
+        "wires": [
+            [
+                "node_ui_temp"
+            ]
+        ]
+    },
+    {
+        "id": "node_fn_humi",
+        "type": "function",
+        "z": "flow_demo_local",
+        "name": "取濕度",
+        "func": "msg.payload = msg.payload.humi;\nreturn msg;",
+        "outputs": 1,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 540,
+        "y": 220,
+        "wires": [
+            [
+                "node_ui_humi"
+            ]
+        ]
+    },
+    {
+        "id": "node_fn_dist",
+        "type": "function",
+        "z": "flow_demo_local",
+        "name": "取距離",
+        "func": "msg.payload = msg.payload.dist;\nreturn msg;",
+        "outputs": 1,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 540,
+        "y": 300,
+        "wires": [
+            [
+                "node_ui_dist"
+            ]
+        ]
+    },
+    {
+        "id": "node_ui_temp",
+        "type": "ui_gauge",
+        "z": "flow_demo_local",
+        "name": "溫度 gauge",
+        "group": "node_ui_group",
+        "order": 1,
+        "width": 4,
+        "height": 4,
+        "gtype": "gage",
+        "title": "溫度",
+        "label": "°C",
+        "format": "{{value}}",
+        "min": 0,
+        "max": "50",
+        "colors": [
+            "#00b500",
+            "#e6e600",
+            "#ca3838"
+        ],
+        "seg1": "25",
+        "seg2": "35",
+        "x": 740,
+        "y": 140,
+        "wires": []
+    },
+    {
+        "id": "node_ui_dist",
+        "type": "ui_gauge",
+        "z": "flow_demo_local",
+        "name": "距離 gauge",
+        "group": "node_ui_group",
+        "order": 2,
+        "width": 4,
+        "height": 4,
+        "gtype": "gage",
+        "title": "距離",
+        "label": "cm",
+        "format": "{{value}}",
+        "min": 0,
+        "max": "200",
+        "colors": [
+            "#00b500",
+            "#e6e600",
+            "#ca3838"
+        ],
+        "seg1": "50",
+        "seg2": "120",
+        "x": 740,
+        "y": 300,
+        "wires": []
+    },
+    {
+        "id": "node_ui_humi",
+        "type": "ui_chart",
+        "z": "flow_demo_local",
+        "name": "濕度 chart",
+        "group": "node_ui_group",
+        "order": 3,
+        "width": 6,
+        "height": 4,
+        "label": "濕度 %",
+        "chartType": "line",
+        "legend": "false",
+        "xformat": "HH:mm:ss",
+        "interpolate": "linear",
+        "nodata": "",
+        "dot": false,
+        "ymin": "0",
+        "ymax": "100",
+        "removeOlder": 1,
+        "removeOlderPoints": "30",
+        "removeOlderUnit": "3600",
+        "cutout": 0,
+        "useOneColor": false,
+        "useUTC": false,
+        "colors": [
+            "#1f77b4",
+            "#aec7e8",
+            "#ff7f0e",
+            "#2ca02c",
+            "#98df8a",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "outputs": 1,
+        "useDifferentColor": false,
+        "x": 740,
+        "y": 220,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "61ffad26ed3ab4cb",
+        "type": "mqtt in",
+        "z": "8ad4d7b8c578091b",
+        "name": "SmartDesk 資料接收",
+        "topic": "smartdesk/demo-7f29c4/data",
+        "qos": "1",
+        "datatype": "auto-detect",
+        "broker": "872539a432578107",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 110,
+        "y": 320,
+        "wires": [
+            [
+                "c6d4077c33c5da3f",
+                "5c92cf6dc2c5602c",
+                "8526ea9ca79329fe"
+            ]
+        ]
+    },
+    {
+        "id": "c6d4077c33c5da3f",
+        "type": "debug",
+        "z": "8ad4d7b8c578091b",
+        "name": "debug 2",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 300,
+        "y": 280,
+        "wires": []
+    },
+    {
+        "id": "5c92cf6dc2c5602c",
+        "type": "function",
+        "z": "8ad4d7b8c578091b",
+        "name": "SmartDesk 資料分流",
+        "func": "let data = msg.payload;\n\nreturn [\n    {payload: data.temperature, topic: \"溫度\"},\n    {payload: data.humidity, topic: \"濕度\"},\n    {payload: data.distance},\n    {payload: data.sit_seconds},\n    {payload: data.present ? \"有人入座\" : \"座位無人\"},\n    {payload: data.environment_warning ? \"環境異常\" : \"環境正常\"},\n    {payload: data.sit_warning ? \"請起身休息\" : \"未達久坐門檻\"}\n];\nreturn msg;",
+        "outputs": 7,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 320,
+        "y": 340,
+        "wires": [
+            [
+                "0f30ba04323f9115",
+                "4f66bfb863967440"
+            ],
+            [
+                "ac527ebf267f4ec2",
+                "0e41064ef9746f5f"
+            ],
+            [
+                "45f21c0f89ff4e96"
+            ],
+            [
+                "051d3fc80ffbbbb3"
+            ],
+            [
+                "debac66e218f306a"
+            ],
+            [
+                "8188e43729a30550"
+            ],
+            [
+                "0f7ffb18f18f2b21"
+            ]
+        ]
+    },
+    {
+        "id": "0f30ba04323f9115",
+        "type": "ui-gauge",
+        "z": "8ad4d7b8c578091b",
+        "name": "溫度",
+        "group": "1c82f1d90e10aa42",
+        "order": 1,
+        "value": "payload",
+        "valueType": "msg",
+        "width": "6",
+        "height": "4",
+        "gtype": "gauge-half",
+        "gstyle": "needle",
+        "title": "環境溫度",
+        "alwaysShowTitle": false,
+        "floatingTitlePosition": "top-left",
+        "units": "°C",
+        "icon": "",
+        "prefix": "",
+        "suffix": "",
+        "segments": [
+            {
+                "from": "0",
+                "color": "#5cd65c",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "28",
+                "color": "#ffc800",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "30",
+                "color": "#ea5353",
+                "text": "",
+                "textType": "label"
+            }
+        ],
+        "min": 0,
+        "max": "50",
+        "sizeThickness": 16,
+        "sizeGap": 4,
+        "sizeKeyThickness": 8,
+        "styleRounded": true,
+        "styleGlow": false,
+        "className": "",
+        "x": 570,
+        "y": 140,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "ac527ebf267f4ec2",
+        "type": "ui-gauge",
+        "z": "8ad4d7b8c578091b",
+        "name": "濕度",
+        "group": "1c82f1d90e10aa42",
+        "order": 2,
+        "value": "payload",
+        "valueType": "msg",
+        "width": "6",
+        "height": "4",
+        "gtype": "gauge-half",
+        "gstyle": "needle",
+        "title": "環境濕度",
+        "alwaysShowTitle": false,
+        "floatingTitlePosition": "top-left",
+        "units": "%",
+        "icon": "",
+        "prefix": "",
+        "suffix": "",
+        "segments": [
+            {
+                "from": "0",
+                "color": "#5cd65c",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "60",
+                "color": "#ffc800",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "70",
+                "color": "#ea5353",
+                "text": "",
+                "textType": "label"
+            }
+        ],
+        "min": 0,
+        "max": "100",
+        "sizeThickness": 16,
+        "sizeGap": 4,
+        "sizeKeyThickness": 8,
+        "styleRounded": true,
+        "styleGlow": false,
+        "className": "",
+        "x": 590,
+        "y": 240,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "45f21c0f89ff4e96",
+        "type": "ui-gauge",
+        "z": "8ad4d7b8c578091b",
+        "name": "\t距離",
+        "group": "1c82f1d90e10aa42",
+        "order": 3,
+        "value": "payload",
+        "valueType": "msg",
+        "width": "6",
+        "height": "4",
+        "gtype": "gauge-half",
+        "gstyle": "needle",
+        "title": "\t偵測距離",
+        "alwaysShowTitle": false,
+        "floatingTitlePosition": "top-left",
+        "units": "cm",
+        "icon": "",
+        "prefix": "",
+        "suffix": "",
+        "segments": [
+            {
+                "from": "0",
+                "color": "#5cd65c",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "4",
+                "color": "#ffc800",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "7",
+                "color": "#ea5353",
+                "text": "",
+                "textType": "label"
+            }
+        ],
+        "min": 0,
+        "max": "200",
+        "sizeThickness": 16,
+        "sizeGap": 4,
+        "sizeKeyThickness": 8,
+        "styleRounded": true,
+        "styleGlow": false,
+        "className": "",
+        "x": 610,
+        "y": 320,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "051d3fc80ffbbbb3",
+        "type": "ui-gauge",
+        "z": "8ad4d7b8c578091b",
+        "name": "\t久坐時間",
+        "group": "1c82f1d90e10aa42",
+        "order": 4,
+        "value": "payload",
+        "valueType": "msg",
+        "width": "6",
+        "height": "4",
+        "gtype": "gauge-half",
+        "gstyle": "needle",
+        "title": "\t久坐時間",
+        "alwaysShowTitle": false,
+        "floatingTitlePosition": "top-left",
+        "units": "秒",
+        "icon": "",
+        "prefix": "",
+        "suffix": "",
+        "segments": [
+            {
+                "from": "0",
+                "color": "#5cd65c",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "15",
+                "color": "#ffc800",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "20",
+                "color": "#ea5353",
+                "text": "",
+                "textType": "label"
+            }
+        ],
+        "min": 0,
+        "max": "60",
+        "sizeThickness": 16,
+        "sizeGap": 4,
+        "sizeKeyThickness": 8,
+        "styleRounded": true,
+        "styleGlow": false,
+        "className": "",
+        "x": 540,
+        "y": 360,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "debac66e218f306a",
+        "type": "ui-text",
+        "z": "8ad4d7b8c578091b",
+        "group": "1c82f1d90e10aa42",
+        "order": 5,
+        "width": "6",
+        "height": "1",
+        "name": "座位狀態",
+        "label": "座位狀態",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#717171",
+        "wrapText": false,
+        "className": "",
+        "value": "payload",
+        "valueType": "msg",
+        "x": 540,
+        "y": 400,
+        "wires": []
+    },
+    {
+        "id": "8188e43729a30550",
+        "type": "ui-text",
+        "z": "8ad4d7b8c578091b",
+        "group": "1c82f1d90e10aa42",
+        "order": 6,
+        "width": "6",
+        "height": "1",
+        "name": "環境狀態",
+        "label": "環境狀態",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#717171",
+        "wrapText": false,
+        "className": "",
+        "value": "payload",
+        "valueType": "msg",
+        "x": 520,
+        "y": 440,
+        "wires": []
+    },
+    {
+        "id": "0f7ffb18f18f2b21",
+        "type": "ui-text",
+        "z": "8ad4d7b8c578091b",
+        "group": "1c82f1d90e10aa42",
+        "order": 7,
+        "width": "6",
+        "height": "1",
+        "name": "\t久坐狀態",
+        "label": "\t久坐狀態",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#717171",
+        "wrapText": false,
+        "className": "",
+        "value": "payload",
+        "valueType": "msg",
+        "x": 500,
+        "y": 500,
+        "wires": []
+    },
+    {
+        "id": "4f66bfb863967440",
+        "type": "ui-chart",
+        "z": "8ad4d7b8c578091b",
+        "group": "d8c5e37fda4da63f",
+        "name": "\t溫度歷史紀錄",
+        "label": "\t溫度變化 (°C)",
+        "order": 1,
+        "chartType": "line",
+        "category": "topic",
+        "categoryType": "msg",
+        "xAxisLabel": "",
+        "xAxisProperty": "",
+        "xAxisPropertyType": "timestamp",
+        "xAxisType": "time",
+        "xAxisFormat": "",
+        "xAxisFormatType": "auto",
+        "xmin": "",
+        "xmax": "",
+        "yAxisLabel": "",
+        "yAxisProperty": "payload",
+        "yAxisPropertyType": "msg",
+        "ymin": "0",
+        "ymax": "50",
+        "bins": 10,
+        "action": "append",
+        "stackSeries": false,
+        "pointShape": "circle",
+        "pointRadius": 4,
+        "showLegend": true,
+        "removeOlder": 1,
+        "removeOlderUnit": "3600",
+        "removeOlderPoints": "",
+        "colors": [
+            "#0095ff",
+            "#ff0000",
+            "#ff7f0e",
+            "#2ca02c",
+            "#a347e1",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "textColor": [
+            "#666666"
+        ],
+        "textColorDefault": true,
+        "gridColor": [
+            "#e5e5e5"
+        ],
+        "gridColorDefault": true,
+        "width": 6,
+        "height": "5",
+        "className": "",
+        "interpolation": "linear",
+        "x": 600,
+        "y": 180,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "0e41064ef9746f5f",
+        "type": "ui-chart",
+        "z": "8ad4d7b8c578091b",
+        "group": "d8c5e37fda4da63f",
+        "name": "\t濕度歷史紀錄",
+        "label": "chart",
+        "order": 2,
+        "chartType": "line",
+        "category": "topic",
+        "categoryType": "msg",
+        "xAxisLabel": "",
+        "xAxisProperty": "",
+        "xAxisPropertyType": "timestamp",
+        "xAxisType": "time",
+        "xAxisFormat": "",
+        "xAxisFormatType": "auto",
+        "xmin": "",
+        "xmax": "",
+        "yAxisLabel": "",
+        "yAxisProperty": "payload",
+        "yAxisPropertyType": "msg",
+        "ymin": "0",
+        "ymax": "100",
+        "bins": 10,
+        "action": "append",
+        "stackSeries": false,
+        "pointShape": "circle",
+        "pointRadius": 4,
+        "showLegend": true,
+        "removeOlder": 1,
+        "removeOlderUnit": "3600",
+        "removeOlderPoints": "",
+        "colors": [
+            "#0095ff",
+            "#ff0000",
+            "#ff7f0e",
+            "#2ca02c",
+            "#a347e1",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "textColor": [
+            "#666666"
+        ],
+        "textColorDefault": true,
+        "gridColor": [
+            "#e5e5e5"
+        ],
+        "gridColorDefault": true,
+        "width": 6,
+        "height": "5",
+        "className": "",
+        "interpolation": "linear",
+        "x": 620,
+        "y": 280,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "c0cc7dcca3f471cd",
+        "type": "ui-slider",
+        "z": "8ad4d7b8c578091b",
+        "group": "7e9a6a03ea7684e5",
+        "name": "\t溫度門檻",
+        "label": "\t溫度門檻 (°C)",
+        "tooltip": "",
+        "order": 3,
+        "width": "12",
+        "height": "1",
+        "passthru": false,
+        "outs": "all",
+        "topic": "topic",
+        "topicType": "msg",
+        "thumbLabel": "true",
+        "showTicks": "always",
+        "min": "20",
+        "max": "50",
+        "step": 1,
+        "className": "",
+        "iconPrepend": "",
+        "iconAppend": "",
+        "color": "",
+        "colorTrack": "",
+        "colorThumb": "",
+        "showTextField": false,
+        "x": 780,
+        "y": 220,
+        "wires": [
+            [
+                "7478734bb8d1357e"
+            ]
+        ]
+    },
+    {
+        "id": "c9787aa10a904366",
+        "type": "ui-slider",
+        "z": "8ad4d7b8c578091b",
+        "group": "7e9a6a03ea7684e5",
+        "name": "\t濕度門檻",
+        "label": "濕度門檻 (%)",
+        "tooltip": "",
+        "order": 2,
+        "width": "12",
+        "height": "1",
+        "passthru": false,
+        "outs": "all",
+        "topic": "topic",
+        "topicType": "msg",
+        "thumbLabel": "true",
+        "showTicks": "always",
+        "min": "30",
+        "max": "100",
+        "step": 1,
+        "className": "",
+        "iconPrepend": "",
+        "iconAppend": "",
+        "color": "",
+        "colorTrack": "",
+        "colorThumb": "",
+        "showTextField": false,
+        "x": 780,
+        "y": 280,
+        "wires": [
+            [
+                "abcd6cf6384c51e7"
+            ]
+        ]
+    },
+    {
+        "id": "6f650dc324f61eb2",
+        "type": "ui-slider",
+        "z": "8ad4d7b8c578091b",
+        "group": "7e9a6a03ea7684e5",
+        "name": "\t久坐門檻",
+        "label": "\t久坐門檻 (秒)",
+        "tooltip": "",
+        "order": 1,
+        "width": "12",
+        "height": "1",
+        "passthru": false,
+        "outs": "all",
+        "topic": "topic",
+        "topicType": "msg",
+        "thumbLabel": "true",
+        "showTicks": "always",
+        "min": "5",
+        "max": "60",
+        "step": "5",
+        "className": "",
+        "iconPrepend": "",
+        "iconAppend": "",
+        "color": "",
+        "colorTrack": "",
+        "colorThumb": "",
+        "showTextField": false,
+        "x": 780,
+        "y": 340,
+        "wires": [
+            [
+                "4ced1eb044e45c51"
+            ]
+        ]
+    },
+    {
+        "id": "7478734bb8d1357e",
+        "type": "function",
+        "z": "8ad4d7b8c578091b",
+        "name": "設定溫度門檻",
+        "func": "msg.payload = JSON.stringify({\n    temp_limit: Number(msg.payload)\n});\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 980,
+        "y": 220,
+        "wires": [
+            [
+                "0c5f6c29a7c2b222",
+                "3987d18530139aaa"
+            ]
+        ]
+    },
+    {
+        "id": "abcd6cf6384c51e7",
+        "type": "function",
+        "z": "8ad4d7b8c578091b",
+        "name": "設定濕度門檻",
+        "func": "msg.payload = JSON.stringify({\n    hum_limit: Number(msg.payload)\n});\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 980,
+        "y": 280,
+        "wires": [
+            [
+                "0c5f6c29a7c2b222",
+                "3987d18530139aaa"
+            ]
+        ]
+    },
+    {
+        "id": "4ced1eb044e45c51",
+        "type": "function",
+        "z": "8ad4d7b8c578091b",
+        "name": "設定久坐門檻",
+        "func": "msg.payload = JSON.stringify({\n    sit_limit: Number(msg.payload)\n});\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 980,
+        "y": 340,
+        "wires": [
+            [
+                "0c5f6c29a7c2b222",
+                "3987d18530139aaa"
+            ]
+        ]
+    },
+    {
+        "id": "0c5f6c29a7c2b222",
+        "type": "mqtt out",
+        "z": "8ad4d7b8c578091b",
+        "name": "SmartDesk 遠端控制",
+        "topic": "smartdesk/demo-7f29c4/config",
+        "qos": "1",
+        "retain": "false",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "872539a432578107",
+        "x": 1180,
+        "y": 280,
+        "wires": []
+    },
+    {
+        "id": "3987d18530139aaa",
+        "type": "debug",
+        "z": "8ad4d7b8c578091b",
+        "name": "debug 3",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 1160,
+        "y": 200,
+        "wires": []
+    },
+    {
+        "id": "8526ea9ca79329fe",
+        "type": "function",
+        "z": "8ad4d7b8c578091b",
+        "name": "CSV 資料整理",
+        "func": "\ntry {\n    let data = msg.payload;\n\n    // 如果收到的是字串，轉換成物件\n    if (typeof data === \"string\") {\n        data = JSON.parse(data);\n    }\n\n    // 檢查資料格式\n    if (!data || typeof data !== \"object\") {\n        throw new Error(\"資料格式錯誤\");\n    }\n\n    // 整理 CSV 欄位\n    msg.payload = {\n        timestamp: new Date().toLocaleString(\"sv-SE\", {\n            timeZone: \"Asia/Taipei\"\n        }),\n        temperature: data.temperature,\n        humidity: data.humidity,\n        distance: data.distance,\n        present: data.present,\n        sit_seconds: data.sit_seconds,\n        environment_warning: data.environment_warning,\n        sit_warning: data.sit_warning,\n        simulation: data.simulation\n    };\n\n    return msg;\n\n} catch (error) {\n    node.error(\"CSV 資料處理失敗：\" + error.message, msg);\n    return null;\n}\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 160,
+        "y": 440,
+        "wires": [
+            [
+                "39a61d78501e7b36"
+            ]
+        ]
+    },
+    {
+        "id": "39a61d78501e7b36",
+        "type": "csv",
+        "z": "8ad4d7b8c578091b",
+        "name": "轉換 CSV 格式",
+        "spec": "rfc",
+        "sep": ",",
+        "hdrin": "",
+        "hdrout": "none",
+        "multi": "one",
+        "ret": "\\r\\n",
+        "temp": "timestamp,temperature,humidity,distance,present,sit_seconds,environment_warning,sit_warning,simulation",
+        "skip": "0",
+        "strings": true,
+        "include_empty_strings": "",
+        "include_null_values": true,
+        "x": 180,
+        "y": 520,
+        "wires": [
+            [
+                "9df8f46f836a2882"
+            ]
+        ]
+    },
+    {
+        "id": "9df8f46f836a2882",
+        "type": "file",
+        "z": "8ad4d7b8c578091b",
+        "name": "儲存 CSV 歷史資料",
+        "filename": "C:\\Users\\USER\\Desktop\\SmartDesk\\smartdesk_data.csv",
+        "filenameType": "str",
+        "appendNewline": false,
+        "createDir": true,
+        "overwriteFile": "false",
+        "encoding": "utf8",
+        "x": 170,
+        "y": 600,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "f351298fab5b6dc6",
+        "type": "global-config",
+        "env": [],
+        "modules": {
+            "node-red-dashboard": "3.6.6",
+            "@flowfuse/node-red-dashboard": "1.41.0"
+        }
+    }
+]
